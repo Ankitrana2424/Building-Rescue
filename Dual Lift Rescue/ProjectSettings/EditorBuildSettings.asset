@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Dual Lift Rescue/Rescue Mission.unity
+    guid: 9982c88df82c0468ba0d3130bd2536b5
+  - enabled: 1
+    path: Assets/Dual Lift Rescue/Missions/Rescue Mission 02.unity
+    guid: faba2094e11f243e6af05db348d7919b
+  - enabled: 1
+    path: Assets/Dual Lift Rescue/Missions/Rescue Mission 03.unity
+    guid: 0e7f2509231634028898ea6d40570f5d
+  - enabled: 1
+    path: Assets/Dual Lift Rescue/Missions/Rescue Mission 04.unity
+    guid: f897b2f7cc6c4468e9cb16e6264dc3ed
+  - enabled: 1
+    path: Assets/Dual Lift Rescue/Missions/Rescue Mission 05.unity
+    guid: abfa1d58aab7746b89ce183109de14c8
+  - enabled: 1
+    path: Assets/Dual Lift Rescue/Missions/Rescue Mission 06.unity
+    guid: ed61d7937567a4a4287f43fe8a7bc934
+  - enabled: 1
+    path: Assets/Dual Lift Rescue/Missions/Rescue Mission 07.unity
+    guid: e77bf0ba133b34b139a4a112b4f1a1ae
+  - enabled: 1
+    path: Assets/Dual Lift Rescue/Missions/Rescue Mission 08.unity
+    guid: ca38351753955438f8271cb4053426d5
+  - enabled: 1
+    path: Assets/Dual Lift Rescue/Missions/Rescue Mission 09.unity
+    guid: 919f7f9b8d4944db5907a4f146d6bbe3
+  - enabled: 1
+    path: Assets/Dual Lift Rescue/Missions/Rescue Mission 10.unity
+    guid: d00ff5866d6734f46ad4a1274b099912
+  - enabled: 1
+    path: Assets/Scenes/SampleScene.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0

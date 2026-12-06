@@ -1,0 +1,40 @@
+# Unity Generated Folders
+/Dual Lift Rescue/[Ll]ibrary/
+/Dual Lift Rescue/[Tt]emp/
+/Dual Lift Rescue/[Oo]bj/
+/Dual Lift Rescue/[Bb]uild/
+/Dual Lift Rescue/[Bb]uilds/
+/Dual Lift Rescue/[Ll]ogs/
+/Dual Lift Rescue/[Uu]ser[Ss]ettings/
+/Dual Lift Rescue/[Mm]emoryCaptures/
+/Dual Lift Rescue/[Rr]ecordings/
+
+# Visual Studio and IDE Files
+.vs/
+.vscode/
+.idea/
+.gradle/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.suo
+*.tmp
+
+# Build Files
+*.apk
+*.aab
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Unity Crash Reports
+sysinfo.txt
+
+# Local Unity Version Control workspace
+/Dual Lift Rescue/.plastic/
